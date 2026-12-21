@@ -18,7 +18,7 @@ xflags = "^0.3"
 uuid = { version = "^1.23", features = ["v4"] }
 plex-api = { path = "../plex-api" }
 tokio = { version = "^1.23", features = ["rt-multi-thread", "time"] }
-walkdir = "^2"
+walkdir = "^3"
 semver = "^1.0.28"
 ureq = "^3.3.0"
 regex = "^1.7"
