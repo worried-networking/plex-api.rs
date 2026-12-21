@@ -22,7 +22,7 @@ walkdir = "^2"
 semver = "^1.0.28"
 ureq = "^3.3.0"
 regex = "^1.7"
-testcontainers = "^0.28"
+testcontainers = "^0.29"
 pathdiff = "^0.2.1"
 sys-info = "^0.9"
 
