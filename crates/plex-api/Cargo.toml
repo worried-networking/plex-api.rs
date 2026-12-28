@@ -47,7 +47,7 @@ regex = "^1.7"
 httpmock = "^0.9.0"
 plex-api-test-helper = { path = "../plex-api-test-helper" }
 rstest = "^0.29.0"
-rpassword = "^7.2"
+rpassword = "^8.0"
 dash-mpd = { version = "^0.20.0", default-features = false }
 hls_m3u8 = "^0.7.0"
 mp4 = "^0.14.0"
